@@ -1,0 +1,5 @@
+# Local make.fun kit (competition bundle, not part of the entry).
+u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15-kit/
+__pycache__/
+# Local test output (the grader writes /output/entry.txt itself).
+output/
