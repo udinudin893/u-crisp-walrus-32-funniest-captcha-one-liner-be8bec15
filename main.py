@@ -2,7 +2,9 @@
 """Funniest CAPTCHA One-Liner entry.
 
 Writes a single line, spoken by a CAPTCHA challenge to the human trying
-to prove they are not a robot, to /output/entry.txt.
+to prove they are not a robot, to /output/entry.txt. The line accuses the
+human of moving the mouse like a robot pretending to be a human pretending
+to be a robot, then asks them to try again, slower, and with feeling.
 
 Standard library only. No network, no input files, no randomness:
 the same line is produced on every run.
@@ -10,10 +12,11 @@ the same line is produced on every run.
 
 import os
 
+# Panel pick: the mouse-movement robot recursion (134 chars).
 LINE = (
-    "Please select all squares with a bicycle. "
-    "There is no bicycle. There never was one. "
-    "I simply enjoy watching you try."
+    "Your mouse movements look exactly like a robot pretending to be "
+    "a human pretending to be a robot. "
+    "Try again, slower, and with feeling."
 )
 
 
